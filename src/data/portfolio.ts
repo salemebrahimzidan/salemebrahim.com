@@ -34,6 +34,7 @@ export const site = {
 
 export const navSections = [
   { id: "home", label: "Home" },
+  { id: "services", label: "Services" },
   { id: "about", label: "About" },
   { id: "skills", label: "Tech Stack" },
   { id: "projects", label: "Projects" },
