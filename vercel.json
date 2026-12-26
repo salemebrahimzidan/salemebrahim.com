@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/tasmeem-mawaqi", "destination": "/tasmeem-mawaqi/index.html" },
+    { "source": "/tasmeem-mawaqi/", "destination": "/tasmeem-mawaqi/index.html" }
+  ]
+}

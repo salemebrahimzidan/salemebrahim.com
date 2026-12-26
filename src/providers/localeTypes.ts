@@ -30,6 +30,7 @@ export type ServiceCopy = {
 export type LocaleMessages = {
   nav: {
     home: string
+    services: string
     about: string
     skills: string
     trust: string
@@ -87,6 +88,12 @@ export type LocaleMessages = {
     whatIDoBullets: string[]
     whatIDoClosing: string
     services: ServiceCopy[]
+  }
+  services: {
+    title: string
+    subtitle: string
+    pageLink: string
+    items: ServiceCopy[]
   }
   skills: {
     title: string

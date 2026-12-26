@@ -43,6 +43,7 @@ export function DocumentMeta() {
     upsertMeta('name', 'twitter:card', 'summary_large_image')
     upsertMeta('name', 'twitter:title', t('seo.title'))
     upsertMeta('name', 'twitter:description', description)
+    upsertMeta('property', 'og:image', 'https://salemebrahim.com/media/salem.jpeg')
   }, [locale, t])
 
   return null

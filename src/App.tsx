@@ -5,13 +5,14 @@ import { SiteFooter } from './components/layout/SiteFooter'
 import { AboutSection } from './components/sections/AboutSection'
 import { ContactSection } from './components/forms/InquiryFormSection'
 import { HeroSection } from './components/sections/HeroSection'
+import { ServicesSection } from './components/sections/ServicesSection'
 import { ProjectsSection } from './components/sections/ProjectsSection'
 import { QualificationSection } from './components/sections/QualificationSection'
 import { SkillsSection } from './components/sections/SkillsSection'
 import { navSections } from './data/portfolio'
 import { useScrollSpy } from './hooks/useScrollSpy'
 
-const navbarOrder = ['home', 'about', 'skills', 'projects', 'qualification', 'contact'] as const
+const navbarOrder = ['home', 'services', 'about', 'skills', 'projects', 'qualification', 'contact'] as const
 
 function App() {
   const navbarItems = useMemo(
@@ -35,6 +36,7 @@ function App() {
           onViewProjects={() => scrollTo('projects')}
           onContact={() => scrollTo('contact')}
         />
+        <ServicesSection />
         <SkillsSection />
         <AboutSection />
         <ProjectsSection />

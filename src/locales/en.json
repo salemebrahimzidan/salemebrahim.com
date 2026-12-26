@@ -1,6 +1,7 @@
 {
   "nav": {
     "home": "Home",
+    "services": "Services",
     "about": "About",
     "skills": "Skills",
     "trust": "Approach",
@@ -26,8 +27,8 @@
     "name": "Salem Ebrahim"
   },
   "seo": {
-    "title": "Salem Ebrahim | Frontend Developer",
-    "description": "Frontend Developer building responsive web applications, dashboards, and business systems with React and TypeScript."
+    "title": "Salem Ebrahim | Website Design & Frontend Developer",
+    "description": "Salem Ebrahim designs responsive websites and builds web applications and dashboards for businesses, in Arabic and English, with React and TypeScript."
   },
   "hero": {
     "kicker": "React • TypeScript • Modern Web Applications",
@@ -37,7 +38,7 @@
     "contact": "Get In Touch",
     "badge": "Frontend Developer",
     "greeting": "Hi, I'm",
-    "lead": "I build modern and responsive web applications.",
+    "lead": "I design responsive websites and build modern web applications.",
     "noteLine1": "Better UI experiences,",
     "noteLine2": "Better products.",
     "cardTitle": "React + TypeScript",
@@ -69,8 +70,8 @@
     "whatIDoClosing": "I focus on interfaces that stay clear as the workflow gets more detailed.",
     "services": [
       {
-        "title": "Responsive Websites",
-        "text": "Pixel-perfect, fast and accessible designs."
+        "title": "Website Design",
+        "text": "Responsive, fast, and accessible websites for businesses and individuals."
       },
       {
         "title": "Dashboard & SaaS",
@@ -83,6 +84,29 @@
       {
         "title": "UI/UX Implementation",
         "text": "Clean code, reusable components, best practices."
+      }
+    ]
+  },
+  "services": {
+    "title": "Website design and services",
+    "subtitle": "I design websites that explain the business clearly, and I build apps and dashboards when the work needs more than a brochure site.",
+    "pageLink": "Website design page",
+    "items": [
+      {
+        "title": "Business websites",
+        "text": "A site that presents the business, its services, and contact options, and works clearly on mobile and desktop."
+      },
+      {
+        "title": "Service websites",
+        "text": "Pages for services and FAQs, with direct WhatsApp and phone contact."
+      },
+      {
+        "title": "Arabic and English websites",
+        "text": "Interfaces that support Arabic and English, with the correct direction for each language."
+      },
+      {
+        "title": "Stores and admin dashboards",
+        "text": "When needed, the work can include a store or an admin dashboard for content, orders, and data."
       }
     ]
   },
@@ -225,7 +249,7 @@
     "button": "Contact Me"
   },
   "footer": {
-    "blurb": "Frontend Developer working with React and TypeScript — web applications, dashboards, and business systems.",
+    "blurb": "Website design and web apps with React and TypeScript — responsive websites, dashboards, and business systems.",
     "quickLinks": "Quick Links",
     "connect": "Connect With Me",
     "copyright": "© {{year}} {{name}}. All rights reserved."

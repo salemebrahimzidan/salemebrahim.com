@@ -46,6 +46,12 @@ export function SiteFooter() {
               {rest ? <span className="font-semibold">{rest}</span> : null}
             </h3>
             <p className="max-w-xs text-sm leading-relaxed text-muted-foreground md:text-start">{t('footer.blurb')}</p>
+            <a
+              href="/tasmeem-mawaqi/"
+              className="mt-3 inline-flex text-sm font-semibold text-accent-warm hover:underline"
+            >
+              {t('services.pageLink')}
+            </a>
           </div>
           <div>
             <h3 className="locale-label mb-4 text-sm font-semibold text-primary">
